@@ -1,0 +1,77 @@
+Privacy Policy
+
+Our commitment
+
+This project is being developed with privacy as a core principle.
+
+Our goal is to create a browser extension that helps users identify and filter AI-generated images without unnecessarily collecting personal information or monitoring their browsing activity.
+
+1. Local processing
+
+Where technically practical, image analysis should happen directly on the user’s device.
+
+The extension should prioritise local processing for:
+
+Image classification.
+Image filtering.
+User preferences.
+Detection results.
+
+2. Browsing data
+
+The extension should not collect or transmit users’ browsing history.
+
+It should only interact with supported websites to provide the image-filtering functionality requested by the user.
+
+3. Personal information
+
+The initial version should not require:
+
+User registration.
+Personal accounts.
+Email addresses.
+Personal profiles.
+
+The basic extension should work without an account.
+
+4. External services
+
+The initial version should avoid unnecessary external services.
+
+If external services are introduced in the future, their purpose, data access and privacy implications must be clearly documented.
+
+Users should be informed before any significant change to data handling.
+
+5. User preferences
+
+Filtering preferences should be stored locally whenever practical.
+
+Users should be able to change or reset their preferences.
+
+6. Transparency
+
+The project should clearly explain:
+
+What information the extension accesses.
+How images are analysed.
+Whether any information leaves the device.
+What third-party technologies are used.
+What limitations exist.
+
+7. Open-source accountability
+
+The source code should be publicly available so that developers and users can inspect how the extension works.
+
+Privacy-related changes should be documented and reviewed.
+
+8. Future changes
+
+This document describes the intended privacy principles for the project.
+
+It is not a claim that an operational extension already implements every commitment.
+
+Before public release, the actual code, browser permissions, dependencies and data flows must be reviewed to ensure that the implementation matches this policy.
+
+Our principle
+
+Your feed is yours. Your data should be yours too.
