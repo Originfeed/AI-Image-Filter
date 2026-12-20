@@ -1,0 +1,83 @@
+Development Roadmap
+
+Our goal is to build a free, open-source browser extension that gives people control over AI-generated imagery in their social media feeds.
+
+Development will happen in small, testable stages.
+
+Phase 1 — Project foundation
+
+Status: In progress
+
+[x]    Create GitHub repository.
+[x]    Write project README.
+[x]    Define product specifications.
+[ ]    Define project privacy principles.
+[ ]    Establish contribution guidelines.
+[ ]    Choose the final project name and branding.
+
+Phase 2 — Technical foundation
+
+[ ]    Set up the browser extension development environment.
+[ ]    Create the basic extension structure.
+[ ]    Build a minimal popup interface.
+[ ]    Display a basic settings page.
+[ ]    Establish the image detection interface.
+
+Phase 3 — Image identification
+
+[ ]    Research suitable open-source image detection models.
+[ ]    Investigate C2PA provenance verification.
+[ ]    Build the first detection prototype.
+[ ]    Implement verified AI, likely AI and unknown classifications.
+[ ]    Test detection against human-created and AI-generated images.
+[ ]    Measure false positives and false negatives.
+
+Phase 4 — User-controlled filtering
+
+[ ]    Add image labels.
+[ ]    Implement blur functionality.
+[ ]    Implement hide functionality.
+[ ]    Add user-adjustable filtering settings.
+[ ]    Add a feedback mechanism for incorrect classifications.
+
+Phase 5 — Website integration
+
+[ ]    Select the first supported social media platform.
+[ ]    Build its website integration.
+[ ]    Test image detection on real pages.
+[ ]    Improve performance and reliability.
+[ ]    Document supported websites and known limitations.
+
+Phase 6 — Privacy and quality
+
+[ ]    Review local image processing.
+[ ]    Verify that unnecessary browsing data is not collected.
+[ ]    Review extension permissions.
+[ ]    Test performance on different devices.
+[ ]    Conduct security and privacy reviews.
+[ ]    Improve detection accuracy.
+
+Phase 7 — Community beta
+
+[ ]    Publish the first working prototype.
+[ ]    Invite early testers.
+[ ]    Collect user feedback.
+[ ]    Welcome community contributions.
+[ ]    Fix reported problems.
+[ ]    Prepare the first public release.
+
+Long-term possibilities
+
+Support additional browsers.
+Add more social media integrations.
+Improve image provenance detection.
+Support community-led model evaluation.
+Explore mobile companion features.
+
+Development philosophy
+
+We prioritise a reliable, transparent and privacy-conscious product over rapid feature expansion.
+
+Every milestone should result in something testable.
+
+The roadmap is flexible and may change as the project develops.
